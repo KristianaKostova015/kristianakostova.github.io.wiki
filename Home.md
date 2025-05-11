@@ -1,1 +1,1 @@
-Welcome to the kristianakostova.github.io wiki!
+(страницата е изтрита)
